@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trading Journal</string>
+    <string name="add_trade">Add Trade</string>
+    <string name="history">Trade History</string>
+    <string name="statistics">Statistics</string>
+    <string name="settings">Settings &amp; Premium</string>
+    <string name="save_trade">Save trade</string>
+</resources>

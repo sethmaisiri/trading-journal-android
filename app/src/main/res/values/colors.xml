@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="text">#ECEFF1</color>
+    <color name="muted">#90A4AE</color>
+    <color name="accent">#26A69A</color>
+    <color name="profit">#4CAF50</color>
+    <color name="loss">#F44336</color>
+</resources>

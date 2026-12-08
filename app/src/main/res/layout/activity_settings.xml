@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView android:id="@+id/tvPlanInfo" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textColor="@color/text" android:textSize="18sp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="@color/muted"
+        android:text="Free: up to 30 saved trades.\nPremium: unlimited trades and the per-asset breakdown in Statistics." />
+    <Switch android:id="@+id/swPremium" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="20dp"
+        android:text="Premium (demo toggle)" android:textColor="@color/text" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="@color/muted" android:textSize="12sp"
+        android:text="This toggle simulates the freemium gate. Real purchases would use Google Play Billing." />
+</LinearLayout>
